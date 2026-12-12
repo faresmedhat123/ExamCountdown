@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">العد التنازلي للامتحانات</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_subjects">المواد</string>
+    <string name="nav_plan">الخطة</string>
+    <string name="nav_progress">التقدم</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="upcoming_exams">الامتحانات القادمة</string>
+    <string name="today_progress">تقدم اليوم</string>
+    <string name="today_tasks">مهام اليوم</string>
+    <string name="no_subjects">لا توجد مواد بعد</string>
+    <string name="empty_home">أضف مادة وموعد امتحانها لعرض العد التنازلي وخطة المذاكرة.</string>
+    <string name="add_subject">+ إضافة مادة</string>
+    <string name="import_file">✨ استيراد من ملف</string>
+    <string name="save_generate">حفظ وإنشاء الخطة</string>
+    <string name="subject_name">اسم المادة</string>
+    <string name="topics_estimated_hours">الموضوعات والساعات المقدرة</string>
+    <string name="replan_now">إعادة تخطيط الآن</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="progress_overall">الإنجاز الإجمالي</string>
+    <string name="daily_reminder">تذكير الدراسة اليومي</string>
+    <string name="exam_alerts">تنبيهات الامتحانات</string>
+    <string name="missed_tasks">المهام الفائتة</string>
+    <string name="import_review">مراجعة الجدول المستورد</string>
+    <string name="task_complete">إكمال المهمة الدراسية؟</string>
+    <string name="topic_edit">تعديل الموضوع</string>
+</resources>

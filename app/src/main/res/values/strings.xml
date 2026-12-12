@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ExamCountdown</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_plan">Plan</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Settings</string>
+    <string name="upcoming_exams">Upcoming exams</string>
+    <string name="today_progress">Today’s progress</string>
+    <string name="today_tasks">Today’s tasks</string>
+    <string name="no_subjects">No subjects yet</string>
+    <string name="empty_home">Add a subject with its exam date to see your countdown and a study plan.</string>
+    <string name="add_subject">+ Add subject</string>
+    <string name="import_file">✨ Import from file</string>
+    <string name="save_generate">Save and generate plan</string>
+    <string name="subject_name">Subject name</string>
+    <string name="topics_estimated_hours">Topics and estimated hours</string>
+    <string name="replan_now">Re-plan now</string>
+    <string name="notifications">Notifications</string>
+    <string name="progress_overall">Overall completion</string>
+    <string name="daily_reminder">Daily study reminder</string>
+    <string name="exam_alerts">Exam alerts</string>
+    <string name="missed_tasks">Missed tasks</string>
+    <string name="import_review">Review imported schedule</string>
+    <string name="task_complete">Complete study task?</string>
+    <string name="topic_edit">Edit topic</string>
+</resources>
